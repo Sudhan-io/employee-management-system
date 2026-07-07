@@ -1,0 +1,42 @@
+/* General Body Styling overrides */
+body {
+  background-color: #f8f9fa; /* Clean off-white background */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333333;
+}
+
+/* Make sure active navigation links in Navbar stand out */
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #ffffff !important;
+  border-bottom: 2px solid #0d6efd;
+}
+
+/* Badge uppercase helper for department short-codes */
+.uppercase {
+  text-transform: uppercase;
+}
+
+/* Responsive table styling tweaks */
+.table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+/* Remove default link text decoration inside tables */
+.table a {
+  text-decoration: none;
+}
+
+/* Subtle border card design to avoid heavy shadow-blur cards */
+.card {
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  border-radius: 8px !important;
+}
+
+/* Align buttons cleanly inside action grids */
+.btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+}
